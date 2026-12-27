@@ -3,7 +3,7 @@
 Thank you for your interest in contributing to **SupplyShield AI**! We welcome developers, students, researchers, designers, and open-source enthusiasts.
 
 ## 1. Before You Start
-- Read [README.md](README.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), and [docs/LICENSES.md](docs/LICENSES.md).
+- Read [README.md](README.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/LICENSES.md](docs/LICENSES.md), and the Architecture Decision Records in [docs/adr/README.md](docs/adr/README.md).
 - Search existing issues and pull requests to avoid duplicate work.
 - Ask clarifying questions on the issue thread if requirements are unclear.
 
